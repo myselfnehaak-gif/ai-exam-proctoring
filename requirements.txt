@@ -1,0 +1,9 @@
+streamlit==1.56.0
+opencv-python==4.13.0.92
+av==16.1.0
+ollama==0.6.1
+mediapipe==0.10.32
+ultralytics==8.4.14
+streamlit-webrtc==0.64.5
+streamlit-autorefresh==1.0.1
+numpy==2.4.2

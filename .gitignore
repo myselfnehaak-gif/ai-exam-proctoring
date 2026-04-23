@@ -1,0 +1,7 @@
+org/
+orgp/
+ai_pro/
+min_p/
+venv/
+__pycache__/
+*.pyc
